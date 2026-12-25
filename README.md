@@ -2,14 +2,14 @@
 
 Scrape Discord with a JSON API. This repo has working Python examples for DataGuru's Discord scraper APIs: Discord Server Details and Discord Server Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Discord APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Discord Server Details](#discord-server-details) | Scrape Discord server metadata, member counts, online users, description, and invite info. | $0.0022 | [https://dataguru.cc/apis/discord-server/](https://dataguru.cc/apis/discord-server/) |
-| [Discord Server Search](#discord-server-search) | Search public Discord servers and communities by keyword. | $0.0012 | [https://dataguru.cc/apis/discord-search/](https://dataguru.cc/apis/discord-search/) |
+| [Discord Server Details](#discord-server-details) | Scrape Discord server metadata, member counts, online users, description, and invite info. | $0.0006 | [https://dataguru.cc/apis/discord-server/](https://dataguru.cc/apis/discord-server/) |
+| [Discord Server Search](#discord-server-search) | Search public Discord servers and communities by keyword. | $0.0006 | [https://dataguru.cc/apis/discord-search/](https://dataguru.cc/apis/discord-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape Discord server metadata, member counts, online users, description, and invite info.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/discord/server`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/discord-server/
 - Documentation: https://dataguru.cc/documentation/discord-server/
@@ -105,7 +105,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search public Discord servers and communities by keyword.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/discord/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/discord-search/
 - Documentation: https://dataguru.cc/documentation/discord-search/
